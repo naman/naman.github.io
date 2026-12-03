@@ -1,15 +1,4 @@
 main:
-  - title: 'Mending the Border-ed World Through Relationality, Repair and Refusal of Colonial Erasure.'
-    authors: <strong>Naman Gupta</strong>, Arjav Sharma, Foram Gathia, Indranila Bose, Enock Yeboah, Elena Aydarova
-    date: '2026-08-20'
-    publication: 'Workshop Panel at American Educational Research Association (AERA 2027)'
-    pdf: assets/files/workshops/aera27.pdf
-    # bibtex: assets/files/bibs/usenix24.bib
-    # slides: assets/files/slides/usenix24.pdf
-    # image: assets/img/usenix24.png
-    # page: 
-
-
   - title: 'Lessons from Trauma-Informed Training on Technology-Facilitated Abuse for Gender-Based Violence Advocates'
     authors: <strong>Naman Gupta</strong>, Connie W Chau, Sophie Stephenson, Kate Walsh, Rahul Chatterjee
     date: '2026-08-20'
@@ -40,10 +29,20 @@ main:
     # image: assets/img/usenix24.png
     # page: 
 
-  - title: 'Investigating Account Compromise using Data Exports for Survivors of Technology-Facilitated Abuse'
+  - title: 'Mending the Border-ed World Through Relationality, Repair and Refusal of Colonial Erasure.'
+    authors: <strong>Naman Gupta</strong>, Arjav Sharma, Foram Gathia, Indranila Bose, Enock Yeboah, Elena Aydarova
+    date: '2026-08-20'
+    publication: 'Workshop Panel at American Educational Research Association (AERA 2027)'
+    pdf: assets/files/workshops/aera27.pdf
+    # bibtex: assets/files/bibs/usenix24.bib
+    # slides: assets/files/slides/usenix24.pdf
+    # image: assets/img/usenix24.png
+    # page: 
+
+  - title: 'LesTrade: Investigating Account Compromise using Data Exports for Survivors of Technology-Facilitated Abuse'
     authors: Julia Nonnenkamp, <strong>Naman Gupta</strong>, Angela Wang, Sophie Stephenson, Rahul Chatterjee
     date: '2026-01-15'
-    publication: 'In Review at USENIX Security 2027'
+    publication: 'USENIX Security 2027'
     # pdf: https://arxiv.org/pdf/2601.17966
     # bibtex: assets/files/bibs/usenix24.bib
     # slides: assets/files/slides/usenix24.pdf

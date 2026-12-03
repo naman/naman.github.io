@@ -1,5 +1,9 @@
 ### What have I been up to? 🔥
 
+- **Dec'26**: 
+  - Our paper got accepted at [USENIX Security'27](https://chi2027.acm.org/) on investigating account compromise for survivors of Technology-Facilitated Abuse. &#127882;
+
+
 - **Nov'26**: 
   - Our panel got accepted at [AERA'27](https://www.aera.net/) on "Mending the Border-ed World Through Relationality, Repair and Refusal of Colonial Erasure.". &#127882;
   - Our paper won the runners up award at the [CSAW 2026 Applied Research Competition](https://mlab.cyber.nyu.edu/csaw/). [Julia](https://nonnenkamp.com) traveled to New York to present the paper. &#127882;
