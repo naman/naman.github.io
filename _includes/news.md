@@ -2,7 +2,7 @@
 
 - **Dec'26**: 
   - Our paper got accepted at [USENIX Security'27](https://chi2027.acm.org/) on investigating account compromise for survivors of Technology-Facilitated Abuse. &#127882;
-
+  - Our paper got accepted at [CHI'27](https://chi2027.acm.org/) on studying video-conferencing tools for blind and low vision presenters. &#127882;
 
 - **Nov'26**: 
   - Our panel got accepted at [AERA'27](https://www.aera.net/) on "Mending the Border-ed World Through Relationality, Repair and Refusal of Colonial Erasure.". &#127882;
